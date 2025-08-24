@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Oggy & the Cockroaches</title>
+  <link rel="stylesheet" href="oggyFanClub.css" />
+</head>
+<body>
+  <div class="center-image">
+    <img src="Oggyp1.png" alt="Oggy">
+  </div>
+
+  <header>
+    <h1>Oggy & the Cockroaches</h1>
+    <p>The ultimate cartoon chaos! Enjoy the madness of Oggy, Joey, Dee Dee, and Marky.</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Why We Love It</h2>
+      <p>Oggy just wants peace, but those pesky cockroaches never let him rest! It's silly, wild, and pure fun!</p>
+    </section>
+  </main>
+
+  <section class="roach-section">
+    <h2>The Roaches</h2>
+    <div class="roach-container">
+      <div class="roach bounce" title="Joey is the cleverest and leader of the trio.">
+        <img src="joey.png" alt="Joey">
+        <div class="fact">Joey: Master of Mischief!</div>
+      </div>
+      <div class="roach bounce delay-1" title="Dee Dee eats everything—even soap!">
+        <img src="deedee.png" alt="Dee Dee">
+        <div class="fact">Dee Dee: Hungry for Trouble!</div>
+      </div>
+      <div class="roach bounce delay-2" title="Marky loves flirting and reading books.">
+        <img src="marky.png" alt="Marky">
+        <div class="fact">Marky: The Chill Dude!</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quiz-section">
+    <h2>Oggy Quiz!</h2>
+    <form id="quizForm">
+      <label>Who is Oggy's best friend?</label><br>
+      <input type="radio" name="friend" value="Jack"> Jack<br>
+      <input type="radio" name="friend" value="Bob"> Bob<br>
+      <input type="radio" name="friend" value="Joey"> Joey<br>
+      <button type="button" onclick="checkAnswer()">Check Answer</button>
+    </form>
+  </section>
+  <script>
+    function checkAnswer() {
+      const radios = document.getElementsByName('friend');
+      let selected = '';
+      for (const radio of radios) {
+        if (radio.checked) {
+          selected = radio.value;
+          break;
+        }
+      }
+      if (selected === 'Jack') {
+        alert("Correct! Jack is Oggy's best friend.");
+      } else if (selected) {
+        alert("Oops! Try again.");
+      } else {
+        alert("Please select an answer.");
+      }
+    }
+  </script>
+
+  <section class="comments-section">
+    <h2>Oggy Community</h2>
+    <div class="comment">
+      <strong>Alice:</strong> Oggy always makes me laugh!
+    </div>
+    <div class="comment">
+      <strong>Bob:</strong> The roaches are hilarious!
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fan Page of Oggy & the Cockroaches</p>
+  </footer>
+
+</body>
+</html>
